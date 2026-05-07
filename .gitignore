@@ -1,0 +1,17 @@
+# Env files
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+
+# uv lock files
+uv.lock
